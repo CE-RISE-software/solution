@@ -39,7 +39,7 @@ passport systems.
   - RE-Indicators Calculation: **<span class="ce-link-label">[Docker Image]</span>** *rg.fr-par.scw.cloud/ce-rise-software/re-indicators-calculation:latest* - [Documentation](https://ce-rise-software.codeberg.page/re-indicators-calculation-service/) - [Source](https://codeberg.org/CE-RISE-software/re-indicators-calculation-service)
   - SEE Impacts Calculation Service: **<span class="ce-link-label">[Docker Image]</span>** *rg.fr-par.scw.cloud/ce-rise-software/see-impacts-calculation:latest* - [Documentation](https://ce-rise-software.codeberg.page/see-impacts-calculation-service/) - [Source](https://codeberg.org/CE-RISE-software/see-impacts-calculation-service)
 - **Web Dynamic Frontend**
-  - **CE-RISE Dynamic Web Frontend (example):** [Documentation](https://ce-rise-software.codeberg.page/web-dynamic-frontend/) &middot; [Source](https://codeberg.org/CE-RISE-software/web-dynamic-frontend)
+  - CE-RISE Dynamic Web Frontend (example): [Documentation](https://ce-rise-software.codeberg.page/web-dynamic-frontend/) &middot; [Source](https://codeberg.org/CE-RISE-software/web-dynamic-frontend)
 - **Digital Passport Assessment and Insights**
   - Digital Passport Model Assessment Workbench: [Source](https://codeberg.org/CE-RISE-software/dp-assessment-workbench) - [PYPI Package](https://pypi.org/project/dpawb/) - [MCP Server](https://github.com/CE-RISE-software/dp-assessment-workbench/pkgs/container/dpawb-mcp)
   - Intelligent Circular Insights Workbench: [Documentation](https://ce-rise-software.codeberg.page/intelligent-circular-insights/) - [Source](https://codeberg.org/CE-RISE-software/intelligent-circular-insights)
